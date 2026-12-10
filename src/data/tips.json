@@ -1,0 +1,74 @@
+[
+  {
+    "id": "t-tires-1",
+    "category": "tires",
+    "title": "Zasada 7°C",
+    "body": "Gdy średnia temperatura spada poniżej 7°C, mieszanka letnich opon twardnieje i droga hamowania rośnie nawet o kilka metrów. To dobry moment na zimówki."
+  },
+  {
+    "id": "t-tires-2",
+    "category": "tires",
+    "title": "Ciśnienie sprawdzaj na zimno",
+    "body": "Mierz ciśnienie przed jazdą albo po dłuższym postoju. Za niskie ciśnienie podnosi spalanie i szybciej zjada barki opony."
+  },
+  {
+    "id": "t-tires-3",
+    "category": "tires",
+    "title": "Bieżnik: minimum to nie standard",
+    "body": "Prawo wymaga 1,6 mm, ale zimą opona traci przyczepność już przy około 4 mm. Wsuń monetę 1 zł w bieżnik – jeśli widać całą obwódkę, czas na wymianę."
+  },
+  {
+    "id": "t-oil-1",
+    "category": "oil",
+    "title": "Olej co rok, nawet przy małym przebiegu",
+    "body": "Olej starzeje się także wtedy, gdy auto głównie stoi. Krótkie trasy w mieście to dla niego najcięższe warunki – nie czekaj na limit kilometrów."
+  },
+  {
+    "id": "t-oil-2",
+    "category": "oil",
+    "title": "Bagnet raz na tankowanie",
+    "body": "Sprawdzaj poziom oleju na zimnym silniku, na równym podłożu. Poziom bliżej MIN niż MAX? Dolej ten sam olej, który jest w silniku."
+  },
+  {
+    "id": "t-oil-3",
+    "category": "oil",
+    "title": "Specyfikacja ważniejsza niż marka",
+    "body": "Przy wyborze oleju kieruj się normą producenta auta (np. VW 507.00), a nie tylko lepkością. Zły olej może zaszkodzić filtrowi DPF."
+  },
+  {
+    "id": "t-battery-1",
+    "category": "battery",
+    "title": "Mróz zabiera moc akumulatora",
+    "body": "Przy -10°C akumulator oddaje nawet o 30% mniej energii. Jeśli rozrusznik kręci leniwie, sprawdź napięcie – zdrowy akumulator ma ok. 12,6 V."
+  },
+  {
+    "id": "t-battery-2",
+    "category": "battery",
+    "title": "Krótkie trasy nie ładują",
+    "body": "Na 5-minutowym dojeździe alternator nie zdąży uzupełnić energii zużytej na rozruch. Raz w tygodniu zrób dłuższą trasę albo podładuj akumulator prostownikiem."
+  },
+  {
+    "id": "t-battery-3",
+    "category": "battery",
+    "title": "Odbiorniki wyłączaj przed rozruchem",
+    "body": "Ogrzewanie szyby, nawiew i światła włączaj dopiero po odpaleniu silnika. Rozrusznik dostanie wtedy całą dostępną energię."
+  },
+  {
+    "id": "t-brakes-1",
+    "category": "brakes",
+    "title": "Pisk to sygnał, nie hałas",
+    "body": "Metaliczny pisk przy hamowaniu to często wskaźnik zużycia klocków. Zignorowany kończy się wymianą tarcz – czyli rachunkiem dwa razy wyższym."
+  },
+  {
+    "id": "t-brakes-2",
+    "category": "brakes",
+    "title": "Płyn hamulcowy co 2 lata",
+    "body": "Płyn hamulcowy chłonie wodę i obniża temperaturę wrzenia. Po dwóch latach przy intensywnym hamowaniu pedał może zrobić się miękki."
+  },
+  {
+    "id": "t-brakes-3",
+    "category": "brakes",
+    "title": "Docieranie nowych klocków",
+    "body": "Przez pierwsze 200 km po wymianie unikaj gwałtownego hamowania. Klocki i tarcze muszą się do siebie dopasować, żeby hamować z pełną siłą."
+  }
+]

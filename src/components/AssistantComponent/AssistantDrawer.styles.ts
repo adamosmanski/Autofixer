@@ -1,0 +1,77 @@
+import { StyleSheet } from 'react-native';
+import { colors, radius, spacing } from '../../theme/theme';
+
+export const styles = StyleSheet.create({
+  overlay: {
+    ...StyleSheet.absoluteFill,
+    justifyContent: 'flex-end',
+  },
+  backdrop: {
+    ...StyleSheet.absoluteFill,
+    backgroundColor: '#0B1018',
+  },
+  fill: { flex: 1 },
+  sheet: {
+    backgroundColor: colors.card,
+    borderTopLeftRadius: 28,
+    borderTopRightRadius: 28,
+    paddingHorizontal: spacing.xl,
+    shadowColor: '#000',
+    shadowOpacity: 0.15,
+    shadowRadius: 20,
+    shadowOffset: { width: 0, height: -4 },
+    elevation: 16,
+  },
+  handle: {
+    alignSelf: 'center',
+    width: 44,
+    height: 5,
+    borderRadius: 3,
+    backgroundColor: colors.border,
+    marginTop: 10,
+    marginBottom: spacing.md,
+  },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: spacing.md,
+  },
+  avatar: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: colors.service,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: spacing.md,
+  },
+  avatarText: { color: colors.textOnDark, fontWeight: '800', fontSize: 17 },
+  headerText: { flex: 1 },
+  name: { fontSize: 16, fontWeight: '800', color: colors.text },
+  subtitle: { fontSize: 12, color: colors.textMuted, marginTop: 1 },
+  refresh: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: colors.background,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  tip: {
+    flexDirection: 'row',
+    gap: spacing.md,
+    marginBottom: spacing.md,
+  },
+  tipBody: { flex: 1 },
+  chip: {
+    alignSelf: 'flex-start',
+    fontSize: 11,
+    fontWeight: '800',
+    color: colors.service,
+    textTransform: 'uppercase',
+    letterSpacing: 0.6,
+  },
+  tipTitle: { fontSize: 15, fontWeight: '800', color: colors.text, marginTop: 2 },
+  tipText: { fontSize: 13, lineHeight: 18, color: colors.textMuted, marginTop: 3 },
+  chart: { flex: 1, borderRadius: radius.md },
+});

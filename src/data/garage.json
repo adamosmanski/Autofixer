@@ -1,0 +1,92 @@
+{
+  "driver": { "firstName": "Adam", "lastName": "Osmański" },
+  "vehicles": [
+    {
+      "id": "v-corolla",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2020,
+      "plate": "WA 4821K",
+      "mileageKm": 87420,
+      "fuel": "hybryda"
+    },
+    {
+      "id": "v-octavia",
+      "make": "Škoda",
+      "model": "Octavia",
+      "year": 2016,
+      "plate": "WX 735ZS",
+      "mileageKm": 198300,
+      "fuel": "diesel"
+    },
+    {
+      "id": "v-golf",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2011,
+      "plate": "WE 1T305",
+      "mileageKm": 241900,
+      "fuel": "benzyna"
+    }
+  ],
+  "reminders": [
+    { "id": "r-1", "vehicleId": "v-corolla", "kind": "tires", "title": "Wymiana opon na zimowe", "dueInDays": 21, "estimatedCost": 160 },
+    { "id": "r-2", "vehicleId": "v-corolla", "kind": "oil", "title": "Wymiana oleju i filtrów", "dueInDays": 48, "estimatedCost": 420 },
+    { "id": "r-3", "vehicleId": "v-corolla", "kind": "insurance", "title": "Odnowienie OC/AC", "dueInDays": 63, "estimatedCost": 1850 },
+
+    { "id": "r-4", "vehicleId": "v-octavia", "kind": "oil", "title": "Wymiana oleju 5W-30", "dueInDays": 1, "estimatedCost": 380 },
+    { "id": "r-5", "vehicleId": "v-octavia", "kind": "inspection", "title": "Przegląd techniczny", "dueInDays": 5, "estimatedCost": 149 },
+    { "id": "r-6", "vehicleId": "v-octavia", "kind": "brakes", "title": "Klocki hamulcowe – przód", "dueInDays": 12, "estimatedCost": 450 },
+
+    { "id": "r-7", "vehicleId": "v-golf", "kind": "inspection", "title": "Przegląd techniczny", "dueInDays": -3, "estimatedCost": 149 },
+    { "id": "r-8", "vehicleId": "v-golf", "kind": "oil", "title": "Wymiana oleju i filtra", "dueInDays": -8, "estimatedCost": 340 },
+    { "id": "r-9", "vehicleId": "v-golf", "kind": "insurance", "title": "Odnowienie OC", "dueInDays": 0, "estimatedCost": 1320 },
+    { "id": "r-10", "vehicleId": "v-golf", "kind": "tires", "title": "Wymiana opon na zimowe", "dueInDays": 9, "estimatedCost": 140 }
+  ],
+  "repairs": [
+    {
+      "id": "rp-1",
+      "vehicleId": "v-golf",
+      "title": "Wymiana sprzęgła i koła dwumasowego",
+      "workshop": { "name": "Auto-Serwis Mokotów", "rating": 4.8, "distanceKm": 2.4 },
+      "stage": "repair",
+      "quote": 3450,
+      "etaInHours": 28
+    },
+    {
+      "id": "rp-2",
+      "vehicleId": "v-octavia",
+      "title": "Diagnostyka stuków w zawieszeniu",
+      "workshop": { "name": "Serwis Ursus Car", "rating": 4.6, "distanceKm": 5.1 },
+      "stage": "accepted",
+      "quote": 280,
+      "etaInHours": 52
+    }
+  ],
+  "costs": {
+    "v-corolla": [
+      { "fuel": 410, "service": 0, "visits": 0 },
+      { "fuel": 385, "service": 160, "visits": 1 },
+      { "fuel": 440, "service": 0, "visits": 0 },
+      { "fuel": 395, "service": 0, "visits": 0 },
+      { "fuel": 470, "service": 90, "visits": 1 },
+      { "fuel": 430, "service": 0, "visits": 0 }
+    ],
+    "v-octavia": [
+      { "fuel": 720, "service": 0, "visits": 0 },
+      { "fuel": 690, "service": 540, "visits": 1 },
+      { "fuel": 760, "service": 0, "visits": 0 },
+      { "fuel": 705, "service": 220, "visits": 1 },
+      { "fuel": 740, "service": 0, "visits": 0 },
+      { "fuel": 780, "service": 280, "visits": 1 }
+    ],
+    "v-golf": [
+      { "fuel": 520, "service": 310, "visits": 1 },
+      { "fuel": 495, "service": 0, "visits": 0 },
+      { "fuel": 540, "service": 860, "visits": 2 },
+      { "fuel": 510, "service": 0, "visits": 0 },
+      { "fuel": 560, "service": 420, "visits": 1 },
+      { "fuel": 380, "service": 3450, "visits": 2 }
+    ]
+  }
+}
